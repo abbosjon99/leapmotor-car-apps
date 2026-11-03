@@ -26,17 +26,11 @@ Both are installed on the car. The signed APKs are attached to the
     gets the right ones. Details and the cause are in `LP-Companion/README.md`.
   - `LP-Companion/TEST-SCENARIO.md` is the checklist used to test it on the car, with run logs.
 - **[LP-Music](LP-Music/)** — a media companion that does what the car's own NetEase and Migu apps do: it
-  announces the playing sideloaded player (Yandex Music, ...) to the car as media type 13 (title, artist, cover,
+  announces the playing sideloaded player (Yandex Music, Spotify, Youtube...) to the car as media type 13 (title, artist, cover,
   play state), so the dock card, the cluster and the voice assistant show it, and takes the steering-wheel, dock
   button and voice commands back. It has its own home screen with a now-playing widget and a Settings page, and,
   when DiPlay is installed, a switch to hand the wheel buttons to DiPlay while CarPlay is playing.
   How the car does this, and why, is in [LP-Music/FINDINGS.md](LP-Music/FINDINGS.md).
-
-## Credit
-- **DiPlay (wireless CarPlay)** — not included here. Credit to
-  [DiPlay-Leapmotor](https://github.com/Wh1t3co1azZ/DiPlay-Leapmotor) by Wh1t3co1azZ, a fork of
-  [DiPlay](https://github.com/shihabal3amri/DiPlay) (GPL-3.0). LP Music can yield the steering-wheel
-  keys to it while it is playing (toggle in LP Music's settings).
 
 ## Install (over Wi-Fi ADB)
 Download the APKs from the Releases page, then:
@@ -65,5 +59,4 @@ LP-Music is built with the same toolchain (`LP-Music/build.ps1`).
 
 ## Note
 These are personal tools for one specific car, provided as-is. They sideload and re-sign
-third-party apps; re-signed apps with their own signature checks (e.g. Yandex Passport login)
-may refuse to run. Use at your own risk.
+third-party apps; re-signed apps with their own signature checks may refuse to run. Use at your own risk.
